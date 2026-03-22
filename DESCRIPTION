@@ -1,0 +1,16 @@
+Package: KnockoffGAN
+Type: Project
+Title: GAN-Based High-Dimensional Feature Selection Research Pipeline
+Version: 0.1.0
+Authors@R: person("Muyao", "Wang", role = c("aut", "cre"))
+Description: Research project structure for GAN-based knockoff generation and feature selection.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    argparse,
+    jsonlite,
+    knockoff
+Suggests:
+    glmnet,
+    ranger
